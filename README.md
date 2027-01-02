@@ -14,6 +14,9 @@ A browser game where you're dropped into a broken codebase and nobody tells you 
 **[Lake It Easy](https://github.com/NidhiIyer04/Lake-it-easy)** · JavaScript, three.js · [open it](https://nidhiiyer04.github.io/Lake-it-easy/)<br>
 Habits, a planner and a journal, drawn as a village on a lake. No account and no server: everything stays in your browser.
 
+**[QSecure](https://github.com/NidhiIyer04/QSecure-Team-Spectra)** · Python, tree-sitter, FastAPI<br>
+Finds the cryptography in your code that quantum computers will break, and tells you what to replace first. Started as my prototype, then a hackathon project with Team Spectra.
+
 **[SconeVision](https://github.com/NidhiIyer04/ML-Workflow-For-Scones-Unlimited-On-Amazon-SageMaker)** · AWS SageMaker, Lambda, Step Functions<br>
 Tells bicycles from motorcycles, and stops instead of guessing when it isn't sure.
 
