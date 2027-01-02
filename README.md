@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/name.svg" alt="NIDHI, in giant letters. Each letter is a window onto something I built: a bearded mountain, an expiry date, a village on a lake, a galaxy, and the mountain again, erupting." width="100%" />
+  <a href="https://nidhiiyer04.github.io/nidhi-digs/"><img src="assets/name.svg" alt="NIDHI, in giant letters. Each letter is a window onto something I built: a bearded mountain, an expiry date, a village on a sunny lake, a galaxy, and the White Rabbit from my website, checking his watch while cards fall past him." width="100%" /></a>
 </p>
 
 ### Software engineer at Infor in Hyderabad. Efficient, ambitious, slightly caffeinated.
@@ -11,7 +11,7 @@ I like taking things apart to see what's underneath, and then explaining it to p
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://nidhiiyer04.github.io/devtrials/"><img src="assets/devtrials.jpg" alt="DevTrials: a mountain in a red hat, whose long beard is the road through the game" width="100%" /></a>
+      <a href="https://nidhiiyer04.github.io/devtrials/"><img src="assets/devtrials.jpg" alt="DevTrials: a mountain in an old leather hat, whose long beard is the road through the game" width="100%" /></a>
       <h3>DevTrials</h3>
       <p>Broken code, and nobody tells you what's wrong. A fix only counts once your own test proves the bug. Your mentor is a mountain with a temper.</p>
       <p><a href="https://nidhiiyer04.github.io/devtrials/">Play it</a> · <a href="https://nidhiiyer04.github.io/devtrials/how/">How it works</a> · <a href="https://github.com/NidhiIyer04/devtrials">Code</a></p>
@@ -25,7 +25,7 @@ I like taking things apart to see what's underneath, and then explaining it to p
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://nidhiiyer04.github.io/Lake-it-easy/"><img src="assets/lake.jpg" alt="Lake It Easy: a small lit village on a lake at night" width="100%" /></a>
+      <a href="https://nidhiiyer04.github.io/Lake-it-easy/"><img src="assets/lake.jpg" alt="Lake It Easy: a small village on a lake on a bright morning" width="100%" /></a>
       <h3>Lake It Easy</h3>
       <p>A habit tracker for people who are tired. Each habit is a building on a lake. Do it, and its windows light up. Miss a week, and nothing bad happens.</p>
       <p><a href="https://nidhiiyer04.github.io/Lake-it-easy/">Visit the lake</a> · <a href="https://nidhiiyer04.github.io/Lake-it-easy/how/">How it works</a> · <a href="https://github.com/NidhiIyer04/Lake-it-easy">Code</a></p>
