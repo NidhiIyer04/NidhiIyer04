@@ -6,7 +6,7 @@
 
 I like taking things apart to see what's underneath, and then explaining it to people. Everything in the letters above is something I made, and you can open all of it in your browser right now.
 
-[My website](https://nidhiiyer04.github.io/) · [LinkedIn](https://linkedin.com/in/nidhi-iyer-dev)
+[My website](https://nidhiiyer04.github.io/nidhi-digs/) · [LinkedIn](https://linkedin.com/in/nidhi-iyer-dev)
 
 <table>
   <tr>
