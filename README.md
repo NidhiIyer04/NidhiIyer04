@@ -1,37 +1,56 @@
 <p align="center">
-  <img src="assets/Header_2.png" alt="Nidhi Iyer. Efficient. Ambitious. Slightly caffeinated." width="100%" />
+  <img src="assets/name.svg" alt="NIDHI, in giant letters. Each letter is a window onto something I built: a bearded mountain, an expiry date, a village on a lake, a galaxy, and the mountain again, erupting." width="100%" />
 </p>
 
-I'm a software engineer at Infor in Hyderabad, working on ML and AI. I like taking things apart to see what's underneath, and then explaining it to people.
+### Software engineer at Infor in Hyderabad. Efficient, ambitious, slightly caffeinated.
 
-[LinkedIn](https://linkedin.com/in/nidhi-iyer-dev) · [Website](https://nidhiiyer04.github.io/)
+I like taking things apart to see what's underneath, and then explaining it to people. Everything in the letters above is something I made, and you can open all of it in your browser right now.
 
-## Things I've built
+[My website](https://nidhiiyer04.github.io/) · [LinkedIn](https://linkedin.com/in/nidhi-iyer-dev)
 
-**[DevTrials](https://github.com/NidhiIyer04/devtrials)** · TypeScript, React · [play it](https://nidhiiyer04.github.io/devtrials/)<br>
-A browser game where you're dropped into a broken codebase and nobody tells you what's wrong. A fix only counts once your own test proves the bug.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://nidhiiyer04.github.io/devtrials/"><img src="assets/devtrials.jpg" alt="DevTrials: a mountain in a red hat, whose long beard is the road through the game" width="100%" /></a>
+      <h3>DevTrials</h3>
+      <p>Broken code, and nobody tells you what's wrong. A fix only counts once your own test proves the bug. Your mentor is a mountain with a temper.</p>
+      <p><a href="https://nidhiiyer04.github.io/devtrials/">Play it</a> · <a href="https://nidhiiyer04.github.io/devtrials/how/">How it works</a> · <a href="https://github.com/NidhiIyer04/devtrials">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://nidhiiyer04.github.io/QSecure-Team-Spectra/"><img src="assets/qsecure.jpg" alt="QSecure: a yellow label that says stop encrypting with RSA by 2028" width="100%" /></a>
+      <h3>QSecure</h3>
+      <p>Your encryption has a best-before date, because quantum computers are coming for it. Paste in a public repo and this finds the date.</p>
+      <p><a href="https://nidhiiyer04.github.io/QSecure-Team-Spectra/">Scan a repo</a> · <a href="https://nidhiiyer04.github.io/QSecure-Team-Spectra/how.html">How it works</a> · <a href="https://github.com/NidhiIyer04/QSecure-Team-Spectra">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://nidhiiyer04.github.io/Lake-it-easy/"><img src="assets/lake.jpg" alt="Lake It Easy: a small lit village on a lake at night" width="100%" /></a>
+      <h3>Lake It Easy</h3>
+      <p>A habit tracker for people who are tired. Each habit is a building on a lake. Do it, and its windows light up. Miss a week, and nothing bad happens.</p>
+      <p><a href="https://nidhiiyer04.github.io/Lake-it-easy/">Visit the lake</a> · <a href="https://nidhiiyer04.github.io/Lake-it-easy/how/">How it works</a> · <a href="https://github.com/NidhiIyer04/Lake-it-easy">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://nidhiiyer04.github.io/Starlogue/"><img src="assets/starlogue.jpg" alt="Starlogue: a spiral galaxy in which the brightest stars are memories" width="100%" /></a>
+      <h3>Starlogue</h3>
+      <p>A journal the size of a galaxy. Every memory is a star, and inside each star is an album page with your photos and your handwriting.</p>
+      <p><a href="https://nidhiiyer04.github.io/Starlogue/">Fly in</a> · <a href="https://nidhiiyer04.github.io/Starlogue/how/">How it works</a> · <a href="https://github.com/NidhiIyer04/Starlogue">Code</a></p>
+    </td>
+  </tr>
+</table>
 
-**[Lake It Easy](https://github.com/NidhiIyer04/Lake-it-easy)** · JavaScript, three.js · [open it](https://nidhiiyer04.github.io/Lake-it-easy/)<br>
-Habits, a planner and a journal, drawn as a village on a lake. No account and no server: everything stays in your browser.
+### Also in here
 
-**[QSecure](https://github.com/NidhiIyer04/QSecure-Team-Spectra)** · Python, tree-sitter, FastAPI<br>
-Finds the cryptography in your code that quantum computers will break, and tells you what to replace first. Started as my prototype, then a hackathon project with Team Spectra.
+- **[8 Ur-Languages](https://github.com/NidhiIyer04/8-Ur-Languages)**: one small project in each language the others descend from. So far, a rude tic tac toe, a dungeon that saves to Postgres, and a tarot reader for Gemfiles.
+- **[Flower classifier](https://github.com/NidhiIyer04/Image-Classifier)**: names 102 kinds of flower from a photo, and gets 85.5% of them right.
+- **[SconeVision](https://github.com/NidhiIyer04/ML-Workflow-For-Scones-Unlimited-On-Amazon-SageMaker)**: tells bicycles from motorcycles on AWS, and stops instead of guessing when it isn't sure.
 
-**[SconeVision](https://github.com/NidhiIyer04/ML-Workflow-For-Scones-Unlimited-On-Amazon-SageMaker)** · AWS SageMaker, Lambda, Step Functions<br>
-Tells bicycles from motorcycles, and stops instead of guessing when it isn't sure.
+### Away from the keyboard
 
-**[Flower classifier](https://github.com/NidhiIyer04/Image-Classifier)** · PyTorch, Flask<br>
-Names 102 kinds of flower from a photo. Right on 85.5% of the test set, and the trained model is in the repo.
-
-**[8 Ur-Languages](https://github.com/NidhiIyer04/8-Ur-Languages)** · Java, ALGOL 68, SQL, Ruby<br>
-One small project in each language that the others descend from. So far: a rude tic tac toe, a dungeon that saves to Postgres, and a tarot reader for Gemfiles.
-
-**[Starlogue](https://github.com/NidhiIyer04/Starlogue)** · three.js<br>
-Keep your memories as stars in a 3D galaxy. A working prototype.
+I've mentored 164 students, hosted a lot of college events, and will happily talk to a room full of people about any of the above.
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NidhiIyer04/NidhiIyer04/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/NidhiIyer04/NidhiIyer04/output/github-snake.svg" alt="A snake eating my GitHub contributions" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/NidhiIyer04/NidhiIyer04/output/lanterns.svg" alt="Paper lanterns rising over a lake at night, one for each day I built something this past year" width="100%" />
+  <br>
+  <sub>Every lantern is a day I built something in the past year, and bigger ones were busier. The lake redraws itself every night.</sub>
 </p>
